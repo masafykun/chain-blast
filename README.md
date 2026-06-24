@@ -56,8 +56,9 @@ open https://masafykun.github.io/chain-blast/
 ---
 
 ## ライセンス
-![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey.svg?style=flat-square)
 
-本リポジトリには現在ライセンスファイルが含まれていません（All Rights Reserved）。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+
+このプロジェクトは **MIT ライセンス** のもとで公開しています。
 
 © 2026 masafykun (https://github.com/masafykun)
